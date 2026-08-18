@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Maitê 👋
 
-I'm Maitê, a Business Analyst based in Argentina, working remotely with teams across different countries.
+### Operations Systems & Automation | Reporting | Process Improvement
 
-I enjoy building automation and reporting solutions that reduce manual work, improve data quality, and simplify business operations.
+I help teams turn fragmented, manual workflows into clear, reliable systems. My work combines business analysis, operational reporting, workflow design, systems integration, and practical automation.
 
-Most of my projects come from real business challenges, where the goal isn't just to write code, but to create solutions that people actually enjoy using.
+## What I do
 
-I'm currently expanding my knowledge in Python, FastAPI, cloud technologies, and enterprise automation, and I use this GitHub to document my learning and showcase the projects I'm most proud of.
+- Improve operational workflows and management visibility
+- Build reporting, dashboards, integrations, and automation
+- Create solutions that teams can understand, use, and maintain
 
-### Technologies
+## Selected work
 
-Excel • Power Query • VBA • Google Apps Script • JavaScript • Power BI • REST APIs • Python • PowerShell
+- [Slack Operations Bot](https://github.com/maitekenupp/google-apps-script-slack-bot): connects Slack, Notion, Google Drive, Google Docs, and email for project staffing, invoicing, documents, and reporting.
+- [PWB Managed Runtime](https://github.com/maitekenupp/pwb-managed-runtime): a maintainable, version-aware architecture for Excel, VBA, and Power Query workbooks.
+- [JobFlow](https://github.com/maitekenupp/fastapi-qr-workflow-tracker): a mobile-first FastAPI prototype for QR-based operational tracking.
+
+## Tools
+
+Excel • Power Query • Power BI • VBA • Power Automate • Google Apps Script • REST APIs • Python • FastAPI • JavaScript • PowerShell
+
+## Current chapter
+
+I'm building **DOMUS**, an independent operations systems and automation practice for growing organizations. I'm also open to operations, reporting, systems, and automation roles, as well as project-based collaborations.
 
 ### Beyond Work
 
