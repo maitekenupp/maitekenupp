@@ -10,15 +10,15 @@ I help teams turn fragmented, manual workflows into clear, reliable systems. My 
 - Build reporting, dashboards, integrations, and automation
 - Create solutions that teams can understand, use, and maintain
 
-## Selected work
+## Selected Work
 
-- [Slack Operations Bot](https://github.com/maitekenupp/google-apps-script-slack-bot): connects Slack, Notion, Google Drive, Google Docs, and email for project staffing, invoicing, documents, and reporting.
-- [PWB Managed Runtime](https://github.com/maitekenupp/pwb-managed-runtime): a maintainable, version-aware architecture for Excel, VBA, and Power Query workbooks.
-- [JobFlow](https://github.com/maitekenupp/fastapi-qr-workflow-tracker): a mobile-first FastAPI prototype for QR-based operational tracking.
+- [Slack Operations Bot](https://github.com/maitekenupp/google-apps-script-slack-bot) — A self-service tool that lets contractors check their workload, claim open roles, and submit invoices in Slack. It uses Notion for structured records and Google Workspace to generate documents.
+- [LLM-Powered Coaching for Healthcare Sales](https://github.com/maitekenupp/llm-call-coaching-workflow) — A case study and demo on turning sales call transcripts into actionable coaching feedback. It shows how transcript evidence, a 40-point rubric, and human review help address subjectivity in scoring.
+- [Zoho CRM Contact Quick Edit](https://github.com/maitekenupp/zoho-crm-contact-quick-edit) — An embedded widget for updating contact details and mailing addresses directly from a Zoho CRM record. It suggests address fields from a postal code and saves updates through the Zoho Embedded App SDK.
 
 ## Tools
 
-Excel • Power Query • Power BI • VBA • Power Automate • Google Apps Script • REST APIs • Python • FastAPI • JavaScript • PowerShell
+LLM • n8n • Make.com • Notion • Slack • HubSpot • ClickUp • Google Workspace • REST APIs • JavaScript • Python • FastAPI • SQL • Excel • VBA • Power Query
 
 ## Current chapter
 
