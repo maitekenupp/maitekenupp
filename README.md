@@ -15,6 +15,7 @@ I help teams turn fragmented, manual workflows into clear, reliable systems. My 
 - [Slack Operations Bot](https://github.com/maitekenupp/google-apps-script-slack-bot) — A self-service tool that lets contractors check their workload, claim open roles, and submit invoices in Slack. It uses Notion for structured records and Google Workspace to generate documents.
 - [LLM-Powered Coaching for Healthcare Sales](https://github.com/maitekenupp/llm-call-coaching-workflow) — A case study and demo on turning sales call transcripts into actionable coaching feedback. It shows how transcript evidence, a 40-point rubric, and human review help address subjectivity in scoring.
 - [Zoho CRM Contact Quick Edit](https://github.com/maitekenupp/zoho-crm-contact-quick-edit) — An embedded widget for updating contact details and mailing addresses directly from a Zoho CRM record. It suggests address fields from a postal code and saves updates through the Zoho Embedded App SDK.
+- [Process Agent](https://github.com/maitekenupp/process-agent)  — An interactive AI demo that helps users rethink recurring tasks. Built with Cloudflare Workers and Workers AI, it proposes an initial workflow, asks follow-up questions to challenge assumptions, and refines the plan into a small test users can run.
 
 ## Tools
 
