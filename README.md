@@ -1,6 +1,6 @@
 # Hi, I'm Maitê 👋
 
-### Operations Systems & Automation | Reporting | Process Improvement
+### AI Workflow Automation Specialist | Reporting | Process Improvement
 
 I help teams turn fragmented, manual workflows into clear, reliable systems. My work combines business analysis, operational reporting, workflow design, systems integration, and practical automation.
 
